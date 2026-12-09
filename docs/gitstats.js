@@ -1,6 +1,6 @@
 
-gen_date= "2026-12-08 02:05:32"
-gen_duration = 24.3
+gen_date= "2026-12-09 02:05:28"
+gen_duration = 19.6
 report_start = "2017-07-21 08:02:10"
 report_end = "2023-10-30 15:07:49"
 age = 2293
